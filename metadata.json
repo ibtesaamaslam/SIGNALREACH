@@ -1,0 +1,6 @@
+{
+  "name": "SignalReach",
+  "description": "LinkedIn Voyager API reverse-engineering console and client outreach automation workspace built with API-Anything.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
